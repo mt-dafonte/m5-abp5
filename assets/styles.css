@@ -1,0 +1,36 @@
+h1 {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+table {
+  width: 80%;
+  margin: 0 auto; /* Centrar horizontalmente */
+  border: 2px solid #0d6efd; /* Borde general */
+  border-collapse: collapse; /* Evita separación doble de bordes */
+}
+
+th, td {
+  border: 1px solid #ccc !important; /* Borde visible entre celdas */
+  text-align: center;
+}
+
+th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+p {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+footer{
+    background-color: #0d6efd;
+    color: white;
+}
